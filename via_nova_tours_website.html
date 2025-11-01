@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Via Nova Tours</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+    }
+    header {
+      background-color: #1f1f1f;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      color: white;
+      padding: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+    section {
+      padding: 4rem 2rem;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1580254047451-bd299de9f30d?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 8rem 2rem;
+      background-blend-mode: multiply;
+      background-color: rgba(0, 0, 0, 0.4);
+    }
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 2rem;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    input, textarea {
+      padding: 0.75rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    .whatsapp-button {
+      padding: 0.75rem;
+      background-color: #25D366;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .whatsapp-button:hover {
+      background-color: #1ebc59;
+    }
+    footer {
+      background: #1f1f1f;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    @media (max-width: 600px) {
+      .hero {
+        padding: 4rem 1rem;
+      }
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+      height: 200px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Via Nova Tours</h1>
+    <p>Discover New Paths. Travel in Style.</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#packages">Packages</a>
+    <a href="#booking">Book</a>
+    <a href="#blog">Blog</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Your Journey Starts Here</h2>
+    <p>Safari, Coast, Group Trips & Transfers — Tailored for You</p>
+  </section>
+
+  <section id="about">
+    <h2>About Via Nova Tours</h2>
+    <p>At Via Nova, we redefine travel with handpicked experiences, personal service, and a modern luxury touch. Whether you’re chasing sunsets on the coast or lions in the savannah, we’ll get you there in style.</p>
+  </section>
+
+  <section id="packages">
+    <h2>Our Packages</h2>
+    <div class="packages">
+      <div class="card">
+        <h3>Safari Adventures</h3>
+        <p>Explore the wild heart of Africa with our luxury and budget safari packages.</p>
+      </div>
+      <div class="card">
+        <h3>Coastal Escapes</h3>
+        <p>Relax and unwind on Kenya's pristine beaches with curated coastal stays.</p>
+      </div>
+      <div class="card">
+        <h3>Group Getaways</h3>
+        <p>Travel better together — our group tours balance fun, culture, and comfort.</p>
+      </div>
+      <div class="card">
+        <h3>Airport & SGR Transfers</h3>
+        <p>Seamless transport services to airports and train stations, always on time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <h2>Book Your Experience</h2>
+    <form>
+      <label>Name:</label>
+      <input type="text" required />
+      <label>Email:</label>
+      <input type="email" required />
+      <label>What are you interested in?</label>
+      <input type="text" required />
+      <label>Message:</label>
+      <textarea required></textarea>
+      <a href="https://wa.me/254712345678" class="whatsapp-button" target="_blank">Send via WhatsApp</a>
+    </form>
+  </section>
+
+  <section id="blog">
+    <h2>Via Nova Journal</h2>
+    <p>Coming soon: Travel tips, destination guides, and adventure stories.</p>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>A glimpse into the journeys we’ve taken — and the ones you’re about to start.</p>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1603397668193-1a8d68b2bdc2?auto=format&fit=crop&w=800&q=80" alt="Safari" />
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Beach" />
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Group Travel" />
+      <img src="https://images.unsplash.com/photo-1611095564984-8839bfc3c6e6?auto=format&fit=crop&w=800&q=80" alt="Transfer" />
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@vianovatours.com | Phone: +254 712 345 678</p>
+    <p>Follow us on Instagram, Facebook, and TikTok @ViaNovaTours</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Via Nova Tours. All rights reserved.</p>
+  </footer>
+</body>
+</html>
